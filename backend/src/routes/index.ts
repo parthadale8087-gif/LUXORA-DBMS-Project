@@ -1,0 +1,40 @@
+import { Router } from 'express';
+import authRoutes from './authRoutes';
+import watchRoutes from './watchRoutes';
+import brandRoutes from './brandRoutes';
+import categoryRoutes from './categoryRoutes';
+import bookingRoutes from './bookingRoutes';
+import inventoryRoutes from './inventoryRoutes';
+import appointmentRoutes from './appointmentRoutes';
+import customerRoutes from './customerRoutes';
+import orderRoutes from './orderRoutes';
+import paymentRoutes from './paymentRoutes';
+import staffRoutes from './staffRoutes';
+import dashboardRoutes from './dashboardRoutes';
+import reportRoutes from './reportRoutes';
+import wishlistRoutes from './wishlistRoutes';
+import certificateRoutes from './certificateRoutes';
+import serviceHistoryRoutes from './serviceHistoryRoutes';
+import boutiqueRoutes from './boutiqueRoutes';
+
+const router = Router();
+
+router.use('/auth', authRoutes);
+router.use('/watches', watchRoutes);
+router.use('/brands', brandRoutes);
+router.use('/categories', categoryRoutes);
+router.use('/bookings', bookingRoutes);
+router.use('/inventory', inventoryRoutes);
+router.use('/appointments', appointmentRoutes);
+router.use('/customers', customerRoutes);
+router.use('/orders', orderRoutes);
+router.use('/payments', paymentRoutes);
+router.use('/staff', staffRoutes);
+router.use('/admin', dashboardRoutes);
+router.use('/reports', reportRoutes);
+router.use('/wishlist', wishlistRoutes);
+router.use('/certificates', certificateRoutes);
+router.use('/service-history', serviceHistoryRoutes);
+router.use('/boutiques', boutiqueRoutes);
+
+export default router;

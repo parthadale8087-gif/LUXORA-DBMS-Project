@@ -1,0 +1,28 @@
+import { z } from 'zod';
+
+export const watchSchema = z.object({
+  brandId: z.number().int().positive('Brand is required'),
+  categoryId: z.number().int().positive('Category is required'),
+  modelName: z.string().min(2, 'Model name is required'),
+  referenceNumber: z.string().min(2, 'Reference number is required'),
+  description: z.string().min(10, 'Detailed description is required'),
+  price: z.number().nonnegative('Price must be greater than or equal to 0'),
+  movement: z.enum(['Automatic', 'Manual-wind', 'Quartz', 'Tourbillon', 'Spring Drive']),
+  caseMaterial: z.string().min(2, 'Case material is required'),
+  caseDiameterMm: z.number().positive('Case diameter must be positive'),
+  caseThicknessMm: z.number().positive().optional().default(12.0),
+  dialColor: z.string().min(2, 'Dial color is required'),
+  strapMaterial: z.string().min(2, 'Strap material is required'),
+  waterResistance: z.string().optional().default('100m / 330ft'),
+  powerReserveHours: z.number().int().nonnegative().optional().default(48),
+  crystalMaterial: z.string().optional().default('Sapphire Crystal'),
+  complications: z.string().optional().default('Date'),
+  warrantyYears: z.number().int().nonnegative().optional().default(5),
+  releaseYear: z.number().int().optional().nullable(),
+  gender: z.enum(['Men', 'Women', 'Unisex']).optional().default('Unisex'),
+  primaryImageUrl: z.string().url('Primary image URL is required'),
+  isFeatured: z.boolean().optional().default(false),
+  isLimitedEdition: z.boolean().optional().default(false),
+  status: z.enum(['active', 'inactive']).optional().default('active'),
+  additionalImages: z.array(z.string().url()).optional(),
+});

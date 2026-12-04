@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #0B0B0B;
+    color: #E5E5E5;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+}
+
+/* Custom Gold Palette Helpers */
+.text-gold {
+  color: #C8A96B;
+}
+
+.text-gold-light {
+  color: #DFC286;
+}
+
+.bg-gold {
+  background-color: #C8A96B;
+}
+
+.bg-gold-light {
+  background-color: #DFC286;
+}
+
+.border-gold {
+  border-color: #C8A96B;
+}
+
+.hover\:border-gold:hover {
+  border-color: #C8A96B;
+}
+
+.hover\:text-gold:hover {
+  color: #C8A96B;
+}
+
+.hover\:bg-gold:hover {
+  background-color: #C8A96B;
+}
+
+.hover\:bg-gold-light:hover {
+  background-color: #DFC286;
+}
+
+/* Custom Scrollbar for Luxury Aesthetics */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B0B0B;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2A2A2A;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C8A96B;
+}
